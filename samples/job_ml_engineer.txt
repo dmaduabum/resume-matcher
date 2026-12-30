@@ -1,0 +1,12 @@
+Machine Learning Engineer, Recommendations
+
+Responsibilities
+- Train and deploy deep learning recommendation models serving millions of requests per day
+- Build feature pipelines in Spark and maintain model training infrastructure on AWS
+- Optimize model latency and monitor production model performance
+
+Qualifications
+- 3+ years building production machine learning systems
+- Strong Python and PyTorch or TensorFlow skills
+- Experience with Docker, Kubernetes and CI/CD for ML
+- Familiarity with embedding retrieval and approximate nearest neighbor search

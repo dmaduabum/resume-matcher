@@ -1,0 +1,21 @@
+Jordan Lee
+Data Scientist
+
+EXPERIENCE
+Data Scientist, Northwind Marketplace (2023–present)
+- Designed and analyzed A/B tests on checkout and search ranking for a two-sided marketplace with 2M monthly users
+- Built a causal forest model to estimate heterogeneous effects of seller discounts on conversion
+- Wrote SQL and Python pipelines in Airflow feeding weekly pricing dashboards in Tableau
+- Presented experiment results and pricing recommendations to product and finance stakeholders
+
+Research Assistant, State University Economics Department (2021–2023)
+- Estimated difference-in-differences models of a minimum wage change using county panel data in Stata and R
+- Scraped and cleaned 300K job postings with Python and used topic models to classify skill demand
+- Ran Monte Carlo simulations to compare the power of clustered and individually randomized designs
+
+EDUCATION
+M.A. Economics, State University, 2023
+B.S. Mathematics, City College, 2021
+
+SKILLS
+Python (pandas, scikit-learn, statsmodels), R (tidyverse), SQL, Stata, Git, Tableau, Airflow

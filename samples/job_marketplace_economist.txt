@@ -1,0 +1,16 @@
+Economist, Marketplace Pricing
+
+About the role
+You will lead causal analysis of pricing and ranking decisions in our two-sided marketplace.
+
+Responsibilities
+- Design and analyze online experiments, including experiments with marketplace interference
+- Estimate price elasticities and the effects of seller incentives on buyer demand
+- Build structural or causal models to forecast the impact of fee changes
+- Communicate findings and recommendations to senior product and finance leaders
+
+Qualifications
+- Graduate degree in economics, statistics or a related quantitative field
+- Strong experience with causal inference methods such as difference-in-differences, instrumental variables and regression discontinuity
+- Fluency in SQL and Python or R
+- Experience with discrete choice or demand estimation is a plus
